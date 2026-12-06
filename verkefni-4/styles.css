@@ -1,0 +1,154 @@
+ * {
+    box-sizing: border-box;
+}
+body {
+	max-width: 60em; /* = 960px > 1024px */
+	 margin: 0 auto; /* top+bottom = 0 og left+right = miðjað */
+	 font-family: sans-serif;
+}
+/* efnisyfirlit (menu) */
+nav {
+	display: flex;
+	justify-content: space-around;
+	flex-wrap: wrap;
+    background-color: blueviolet;
+}
+nav a:link {
+    display: block;
+    padding: 6px 1.8rem;
+    text-decoration: none;
+    background-color: blueviolet;
+    color: white;
+}
+nav a:visited {
+    color: white;
+}
+nav a:active,
+nav a:hover {
+    background-color: orange;
+}
+footer p {
+  text-align: center;
+}
+main {
+	display: grid;
+	grid-template-columns: 1fr; /* aside + article */
+	margin: 0 1rem; /* spássia í litlum skjáum */
+	line-height: 1.4;
+}
+.margintop5rem {
+	margin-top: 5rem;
+}
+aside li {
+	padding-bottom: 1rem;
+}
+.gulur {
+	background-color: yellow; 
+}
+.raudur {
+	background-color: red; 
+}
+.graenn {
+	background-color: lime;
+}
+.blar {
+	background-color: cyan; 
+}
+
+.row p, .col p {
+	display: flex; 
+	align-items: center; /*lóðrétt */
+	justify-content: center; /*lárétt*/
+	font-size: 1.2em;
+	height: 5em;
+}
+.row {
+	display: flex;
+	flex-flow: row-reverse;
+}
+.row div {
+	flex-grow: 1;
+}
+.col {
+	display: flex;
+	flex-flow: column-reverse;
+}
+/*Verkefni 4.2*/
+.col-2 {
+	display: grid;
+	grid-template-columns: 1fr;
+}
+.col-3 {
+	display: grid;
+	grid-template-columns: 1fr;
+}
+.col-4 {
+	display: grid;
+	grid-template-columns: 1fr;
+}
+.col-131 {
+	display: grid;
+	grid-template-columns: 1fr;
+}
+.col-311 {
+	display: grid;
+	grid-template-columns: 1fr;
+}
+.menu {
+	display: flex;
+	flex-flow: row;
+}
+menu li {
+	list-style-type: none;
+}
+menu a {
+	padding-right: 1rem;
+}
+/* 48rem = 768px */
+@media screen and (min-width:48rem) {
+	.col-2{
+		grid-template-columns: 1fr 1fr;
+		column-gap: 2rem;
+	}
+	.col-3{
+		grid-template-columns: 1fr 1fr;
+		column-gap: 2rem;
+		
+	}
+	.col-4{
+		grid-template-columns: 1fr 1fr;
+		column-gap: 2rem;
+	}
+}
+/* 60rem = 960px */ 
+@media screen and (min-width:60rem) {
+	main {
+		grid-template-columns: 1fr 4fr; /* aside + article */
+		column-gap: 2rem;
+	}
+	.menu {
+		display: flex;
+		flex-flow: column;
+		margin-top: 5rem;
+	}
+	.col-2 {
+		grid-template-columns: 1fr 1fr;
+		column-gap: 2rem;
+	}
+	.col-3 {
+		grid-template-columns: 1fr 1fr 1fr;
+		column-gap: 2rem;
+	}
+	.col-4 {
+		grid-template-columns: 1fr;
+		column-gap: 2rem;
+	}
+	.col-131 {
+		grid-template-columns: 1fr;
+		column-gap: 2rem;
+	}
+	.col-311 {
+		grid-template-columns: 1fr;
+		column-gap: 2rem;
+	}
+}

@@ -1,0 +1,27 @@
+body {
+    color: rgb(4, 9, 52);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: rgb(237, 236, 255);
+    line-height: 1.5;
+    width: 70%;
+    margin: auto; 
+    padding: 0 1rem; /* r- root. em grunnstærð sem er 16px/32px (retina), top-bottom / left-right */
+    border: 2px dashed rgb(11, 11, 11); /*border- width, style, color */
+}
+h1 {
+    color: rgb(7, 21, 174);
+} 
+    .redtxt {color: red;}
+    .poem {padding-left: 3em;}
+    .poem p {
+        color: rgb(235, 20, 49);
+    }
+    a:link{
+        color: rgb(4, 0, 255);
+    }
+    a:visited {
+        color: rgb(41, 243, 10);
+    }
+    a:active {
+        color: blueviolet;
+    }

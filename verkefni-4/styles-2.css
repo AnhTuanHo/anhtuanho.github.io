@@ -1,0 +1,173 @@
+* {
+    box-sizing: border-box;
+}
+body {
+	font-family: sans-serif;
+	display: grid;
+	grid-template-areas: 
+	"nav"
+	"header"
+	"footer"
+	"main"
+	;
+}
+
+/* efnisyfirlit (menu) */
+nav {
+	display: flex;
+	justify-content: space-around;
+	flex-wrap: wrap;
+    background-color: red;
+	grid-area: nav;
+}
+nav a:link {
+    display: block;
+    padding: 4px 1.6rem;
+    text-decoration: none;
+    background-color: red;
+    color: white;
+}
+nav a:visited {
+    color: black;
+
+}
+nav a:active,
+nav a:hover{
+    background-color: aqua;
+}
+header{
+	grid-area: header;
+}
+footer{
+	grid-area: footer;
+}
+.article {
+	grid-area: article;
+}
+.aside {
+	grid-area: aside;
+}
+footer p {
+  text-align: center;
+}
+header h1 {
+	text-align: center;
+}	
+main {
+	grid-area: main;
+	display: grid;
+	grid-template-areas: /* aside + article */
+	"aside"
+	"article";
+	column-gap: 2rem;
+}
+.menu {
+	margin-top: 5rem;
+}
+aside {
+	grid-area: aside;
+}
+aside li{
+	padding-bottom: 1rem;
+}
+
+/* Verkefni 3.2.2 */
+.col-311 {
+	display: grid;
+	grid-template-columns: 3fr 1fr 1fr;
+	column-gap: 2rem;
+}
+.grid1 {
+	display: grid;
+	grid-area: grid1;
+	grid-template-areas: 	
+	"art"
+	"as1"
+	"as2";
+	column-gap: 2rem;
+}
+.grid2 {
+	display: grid;
+	grid-area: grid2;
+	grid-template-areas: 
+	"art"
+	"as1"
+	"as2";
+	column-gap: 2rem;
+}
+.as1 {
+	grid-area: as1;
+}
+.as2 {
+	grid-area: as2;
+}
+.art {
+	grid-area: art;
+}
+/*viðmið 600px */
+@media screen and (min-width:37.5rem) {
+	.menu {
+		display: flex;
+		flex-flow: row;
+		justify-content: space-around;
+	}
+}
+@media screen and (min-width:48rem) {
+	.grid1 {
+		display: grid;
+		grid-area: grid1;
+		grid-template-areas: 	
+		"art as1"
+		"art as2";
+		column-gap: 2rem;
+	}
+	.grid2 {
+		display: grid;
+		grid-area: grid2;
+		grid-template-areas: 
+		"as1 art"
+		"as2 art";
+		column-gap: 2rem;
+	}
+	
+}
+@media screen and (min-width:60rem) {
+	body {
+		max-width: 60rem;/* = 960px > 1024px */
+		margin: 0 auto; /* top+bottom = 0 og left+right = miðjað */
+		font-family: sans-serif;
+		display: grid;
+		grid-template-areas: 
+		"header"
+		"nav"
+		"footer"
+		"main";
+	}
+	main {
+		grid-area: main;
+		display: grid;
+		grid-template-areas: /* aside + article */
+		"article article article article aside "; /*4fr + 1fr */
+		column-gap: 2rem;
+	}
+	.menu {
+		display: block;
+		margin-top: 5rem;
+	}
+	.grid1 {
+		display: grid;
+		grid-area: grid1;
+		grid-template-areas: 	
+		"art art as1"
+		"art art as2";
+		column-gap: 2rem;
+	}
+	.grid2 {
+		display: grid;
+		grid-area: grid2;
+		grid-template-areas: 
+		"art art"
+		"as1 as2";
+		column-gap: 2rem;
+	}
+}

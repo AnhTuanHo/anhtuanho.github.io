@@ -1,0 +1,99 @@
+ * {
+    box-sizing: border-box;
+}
+body {
+	max-width: 60em; /* = 960px > 1024px */
+	 margin: 0 auto; /* top+bottom = 0 og left+right = miðjað */
+	 font-family: sans-serif;
+}
+/* efnisyfirlit (menu) */
+nav {
+	display: flex;
+	justify-content: space-around;
+	flex-wrap: wrap;
+    background-color: blueviolet;
+}
+nav a:link {
+    display: block;
+    padding: 6px 1.8rem;
+    text-decoration: none;
+    background-color: blueviolet;
+    color: white;
+}
+nav a:visited {
+    color: white;
+}
+nav a:active,
+nav a:hover {
+    background-color: orange;
+}
+footer p {
+  text-align: center;
+}
+main {
+	display: grid;
+	grid-template-columns: 1fr 4fr; /* aside + article */
+	column-gap: 2rem;
+}
+.margintop5rem {
+	margin-top: 5rem;
+}
+aside li {
+	padding-bottom: 1rem;
+}
+.gulur {
+	background-color: yellow; 
+}
+.raudur {
+	background-color: red; 
+}
+.graenn {
+	background-color: lime;
+}
+.blar {
+	background-color: cyan; 
+}
+
+.row p, .col p {
+	display: flex; 
+	align-items: center; /*lóðrétt */
+	justify-content: center; /*lárétt*/
+	font-size: 1.2em;
+	height: 5em;
+}
+.row {
+	display: flex;
+	flex-flow: row-reverse;
+}
+.row div {
+	flex-grow: 1;
+}
+.col {
+	display: flex;
+	flex-flow: column-reverse;
+}
+/*Verkefni 3.2.1*/
+.col-2 {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	column-gap: 2rem;
+}
+.col-3 {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	column-gap: 2rem;
+}
+.col-4 {
+	display: grid;
+	grid-template-columns: repeat(4,1fr);
+	column-gap: 2rem;
+}
+.col-131 {
+	display: grid;
+	grid-template-columns: 1fr 3fr 1fr;
+	column-gap: 2rem;
+}
+.col-311 {
+	display: grid;
+	
+}

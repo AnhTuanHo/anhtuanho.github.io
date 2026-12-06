@@ -1,0 +1,129 @@
+* {
+    box-sizing: border-box;
+}
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+    grid-template-columns: 1fr;
+	font-family: "Arial", sans-serif;
+	font-optical-sizing: auto;
+	font-weight: 400;
+	font-style: normal;
+	font-size: 1.2em;
+	line-height: 1.5;
+	display: grid;
+	grid-template-areas: 
+	"nav"
+	"header"
+	"main"
+	"footer";
+	margin: 0;
+	background-image:linear-gradient(to bottom,#e9e1d4,#e6d3b5,#e6c591,#f3c377,#f4b653,#f19f1b ); 
+	color: #6d1305;
+}
+/*menu*/
+header {
+    grid-area: header;
+}
+.sticky-menu {
+    position: sticky;
+    top: 0;
+    align-self: start;
+    background-color: #d6b58a;
+}
+.main-bg {
+    grid-area: main;
+}
+
+iframe {
+    max-width: 100%;
+}
+footer {
+    grid-area: footer;
+}
+nav {
+	display: flex;
+	justify-content: space-around;
+	flex-wrap: wrap;
+    background:#ad3400;
+	grid-area: nav;
+}
+nav a:link {
+    display: block;
+    padding: 4px 1.6rem;
+    text-decoration: none;
+    background-color:#ad3400;
+    color:#3f1010;
+}
+nav a:visited {
+    color:#fffa76;
+}
+nav a:active {
+    color: red;
+}
+nav a:hover{
+    background-color: rgb(255, 0, 0);
+}
+header picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.grid1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "aside"
+        "article";
+}
+.content {
+    grid-area: article;
+    min-width: 0;
+}
+.aside {
+    grid-area: aside;
+}
+.aside-menu {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+}
+.aside-menu a {
+    display: block;
+    padding: 4px 1rem;
+    color: #6d1305;
+    font-weight: bold;
+}
+.container {
+    max-width: 100rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+.col-3 {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.center {
+    text-align: center;
+}
+@media screen and (min-width: 960px) {
+    .grid1 {
+        grid-template-areas: "article aside";
+        grid-template-columns: 3fr 1fr;
+        gap: 2rem;
+    }
+
+    .sticky-menu {
+        top: 1rem;
+}
+    .aside-menu {
+        flex-flow: column;
+    }
+
+    .col-3 {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 1rem;
+    }
+}
